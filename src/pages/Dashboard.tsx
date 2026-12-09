@@ -128,6 +128,12 @@ const Dashboard = () => {
         </div>
       </div>
 
+      <div role="note" className="rounded-xl border border-primary/20 bg-primary/5 px-3 py-2">
+        <p className="text-[10px] leading-relaxed text-muted-foreground">
+          Shared ledger: anyone with this app link can view and update the financial data.
+        </p>
+      </div>
+
       <div className="flex items-center gap-2 flex-wrap">
         <Popover>
           <PopoverTrigger asChild>
